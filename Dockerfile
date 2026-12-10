@@ -26,7 +26,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build \
       -o /out/logpane ./cmd/server
 
 # ---- stage 3: runtime ----
-FROM alpine:3.24
+FROM alpine:3.25
 
 # su-exec: drops root privileges to the requested PUID/PGID (see docker-entrypoint.sh).
 # This is why the runtime base can't be scratch/distroless - we need a shell and
