@@ -3,7 +3,7 @@ module github.com/lepis0/logpane/backend
 go 1.26
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/go-chi/chi/v5 v5.4.0
 	github.com/nxadm/tail v1.4.11
